@@ -36,7 +36,7 @@ jobs:
         run: |
           BASE="https://github.com/tgo-app-dev/vpipe/blob/${VPIPE_COMMIT}"
           cd docs
-          for f in [0-9]*.md; do
+          for f in *.md; do
             sed -i "s|](../vpipe/|](${BASE}/|g" "$f"
           done
           echo "Links rewritten to $BASE"
