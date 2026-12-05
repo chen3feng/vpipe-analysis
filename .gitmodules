@@ -1,0 +1,3 @@
+[submodule "vpipe"]
+	path = vpipe
+	url = https://github.com/tgo-app-dev/vpipe
